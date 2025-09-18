@@ -1,0 +1,11 @@
+[project]
+name = "fastapi-sql-injection-experiment"
+version = "1.0.0"
+description = "SQL Injection vulnerability demonstration with FastAPI"
+dependencies = [
+    "fastapi>=0.104.1",
+    "uvicorn>=0.24.0",
+    "mysql-connector-python>=8.2.0",
+    "python-multipart>=0.0.6",
+]
+requires-python = ">=3.12"
